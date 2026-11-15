@@ -2,7 +2,7 @@
   "version": 1,
   "sourceOrg": "Safecast",
   "targetOrg": "Safecast",
-  "lastDiscovery": "2026-11-08T09:44:33.260Z",
+  "lastDiscovery": "2026-11-15T10:11:31.718Z",
   "totalRepos": 69,
   "repos": {
     "safecast.org": {
@@ -492,7 +492,7 @@
       "lastAttempt": "2026-03-29T09:50:21.071Z",
       "completedAt": "2026-03-29T09:52:45.744Z",
       "lastSyncedAt": "2026-03-29T09:52:45.744Z",
-      "githubPushedAt": "2026-11-08T05:30:59Z",
+      "githubPushedAt": "2026-11-09T08:26:12Z",
       "attemptCount": 1,
       "phases": {
         "apiMigration": true,
@@ -856,7 +856,7 @@
       "lastAttempt": "2026-03-29T09:53:50.597Z",
       "completedAt": "2026-03-29T09:57:35.086Z",
       "lastSyncedAt": "2026-03-29T09:57:35.086Z",
-      "githubPushedAt": "2026-11-04T15:51:08Z",
+      "githubPushedAt": "2026-11-14T22:58:53Z",
       "attemptCount": 1,
       "phases": {
         "apiMigration": true,
@@ -892,15 +892,15 @@
     "safecast-live": {
       "name": "safecast-live",
       "status": "completed",
-      "githubPushedAt": "2026-11-07T18:11:16Z",
+      "lastAttempt": "2026-11-08T09:45:11.405Z",
+      "completedAt": "2026-11-08T09:45:17.896Z",
+      "lastSyncedAt": "2026-11-08T09:45:17.896Z",
+      "githubPushedAt": "2026-11-12T21:59:51Z",
       "attemptCount": 1,
       "phases": {
         "apiMigration": true,
         "branchSync": true
-      },
-      "lastAttempt": "2026-11-08T09:45:11.405Z",
-      "completedAt": "2026-11-08T09:45:17.896Z",
-      "lastSyncedAt": "2026-11-08T09:45:17.896Z"
+      }
     }
   }
 }
