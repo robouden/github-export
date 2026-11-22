@@ -904,23 +904,29 @@
     },
     "minerva-civic-project": {
       "name": "minerva-civic-project",
-      "status": "pending",
-      "attemptCount": 0,
+      "status": "completed",
+      "githubPushedAt": "2026-11-16T12:16:07Z",
+      "attemptCount": 1,
       "phases": {
-        "apiMigration": false,
-        "branchSync": false
+        "apiMigration": true,
+        "branchSync": true
       },
-      "githubPushedAt": "2026-11-16T12:16:07Z"
+      "lastAttempt": "2026-11-22T10:32:04.878Z",
+      "completedAt": "2026-11-22T10:32:09.497Z",
+      "lastSyncedAt": "2026-11-22T10:32:09.497Z"
     },
     "workshops": {
       "name": "workshops",
-      "status": "pending",
-      "attemptCount": 0,
+      "status": "completed",
+      "githubPushedAt": "2026-11-18T17:42:27Z",
+      "attemptCount": 1,
       "phases": {
-        "apiMigration": false,
-        "branchSync": false
+        "apiMigration": true,
+        "branchSync": true
       },
-      "githubPushedAt": "2026-11-18T17:42:27Z"
+      "lastAttempt": "2026-11-22T10:32:09.974Z",
+      "completedAt": "2026-11-22T10:32:12.628Z",
+      "lastSyncedAt": "2026-11-22T10:32:12.628Z"
     }
   }
 }
