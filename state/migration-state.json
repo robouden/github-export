@@ -2,7 +2,7 @@
   "version": 1,
   "sourceOrg": "",
   "targetOrg": "",
-  "lastDiscovery": "2026-11-22T07:54:46.935Z",
+  "lastDiscovery": "2026-11-29T08:33:33.324Z",
   "totalRepos": 691,
   "repos": {
     "aides-jeunes": {
@@ -7262,7 +7262,7 @@
       "lastAttempt": "2026-01-22T08:40:17.941Z",
       "completedAt": "2026-01-22T08:40:27.125Z",
       "lastSyncedAt": "2026-02-07T10:03:43.205Z",
-      "githubPushedAt": "2026-11-15T10:11:34Z",
+      "githubPushedAt": "2026-11-22T10:32:40Z",
       "attemptCount": 1,
       "phases": {
         "apiMigration": true,
@@ -8807,7 +8807,7 @@
       "name": "mitsue-ai-data-center",
       "status": "failed",
       "lastAttempt": "2026-11-22T07:55:28.305Z",
-      "githubPushedAt": "2026-11-22T04:01:23Z",
+      "githubPushedAt": "2026-11-29T00:20:45Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
       "attemptCount": 28,
