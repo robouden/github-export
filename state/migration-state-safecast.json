@@ -2,7 +2,7 @@
   "version": 1,
   "sourceOrg": "Safecast",
   "targetOrg": "Safecast",
-  "lastDiscovery": "2026-11-22T10:31:43.648Z",
+  "lastDiscovery": "2026-11-29T11:15:49.590Z",
   "totalRepos": 71,
   "repos": {
     "safecast.org": {
@@ -492,7 +492,7 @@
       "lastAttempt": "2026-03-29T09:50:21.071Z",
       "completedAt": "2026-03-29T09:52:45.744Z",
       "lastSyncedAt": "2026-03-29T09:52:45.744Z",
-      "githubPushedAt": "2026-11-09T08:26:12Z",
+      "githubPushedAt": "2026-11-28T09:17:04Z",
       "attemptCount": 1,
       "phases": {
         "apiMigration": true,
@@ -856,7 +856,7 @@
       "lastAttempt": "2026-03-29T09:53:50.597Z",
       "completedAt": "2026-03-29T09:57:35.086Z",
       "lastSyncedAt": "2026-03-29T09:57:35.086Z",
-      "githubPushedAt": "2026-11-22T02:35:54Z",
+      "githubPushedAt": "2026-11-24T15:12:09Z",
       "attemptCount": 1,
       "phases": {
         "apiMigration": true,
@@ -905,28 +905,28 @@
     "minerva-civic-project": {
       "name": "minerva-civic-project",
       "status": "completed",
+      "lastAttempt": "2026-11-22T10:32:04.878Z",
+      "completedAt": "2026-11-22T10:32:09.497Z",
+      "lastSyncedAt": "2026-11-22T10:32:09.497Z",
       "githubPushedAt": "2026-11-16T12:16:07Z",
       "attemptCount": 1,
       "phases": {
         "apiMigration": true,
         "branchSync": true
-      },
-      "lastAttempt": "2026-11-22T10:32:04.878Z",
-      "completedAt": "2026-11-22T10:32:09.497Z",
-      "lastSyncedAt": "2026-11-22T10:32:09.497Z"
+      }
     },
     "workshops": {
       "name": "workshops",
       "status": "completed",
+      "lastAttempt": "2026-11-22T10:32:09.974Z",
+      "completedAt": "2026-11-22T10:32:12.628Z",
+      "lastSyncedAt": "2026-11-22T10:32:12.628Z",
       "githubPushedAt": "2026-11-18T17:42:27Z",
       "attemptCount": 1,
       "phases": {
         "apiMigration": true,
         "branchSync": true
-      },
-      "lastAttempt": "2026-11-22T10:32:09.974Z",
-      "completedAt": "2026-11-22T10:32:12.628Z",
-      "lastSyncedAt": "2026-11-22T10:32:12.628Z"
+      }
     }
   }
 }
