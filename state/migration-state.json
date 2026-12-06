@@ -8780,11 +8780,11 @@
     "ZPE": {
       "name": "ZPE",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:33:57.983Z",
+      "lastAttempt": "2026-12-06T08:41:58.464Z",
       "githubPushedAt": "2026-04-11T13:46:41Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 31,
+      "attemptCount": 32,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8793,11 +8793,11 @@
     "Agent-fabric": {
       "name": "Agent-fabric",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:34:07.961Z",
+      "lastAttempt": "2026-12-06T08:42:08.170Z",
       "githubPushedAt": "2026-05-09T12:25:48Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 29,
+      "attemptCount": 30,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8806,11 +8806,11 @@
     "mitsue-ai-data-center": {
       "name": "mitsue-ai-data-center",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:34:17.835Z",
+      "lastAttempt": "2026-12-06T08:42:17.688Z",
       "githubPushedAt": "2026-12-06T01:35:45Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 29,
+      "attemptCount": 30,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8819,11 +8819,11 @@
     "mitsue-v2": {
       "name": "mitsue-v2",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:34:27.774Z",
+      "lastAttempt": "2026-12-06T08:42:27.756Z",
       "githubPushedAt": "2026-12-04T16:46:30Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 28,
+      "attemptCount": 29,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8832,11 +8832,11 @@
     "Mitsue_kids_workshop": {
       "name": "Mitsue_kids_workshop",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:34:37.658Z",
+      "lastAttempt": "2026-12-06T08:42:37.365Z",
       "githubPushedAt": "2026-05-28T02:07:20Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 26,
+      "attemptCount": 27,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8845,11 +8845,11 @@
     "imagearc": {
       "name": "imagearc",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:34:47.497Z",
+      "lastAttempt": "2026-12-06T08:42:46.935Z",
       "githubPushedAt": "2026-07-21T09:18:27Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 19,
+      "attemptCount": 20,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8858,11 +8858,11 @@
     "buzz": {
       "name": "buzz",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:34:57.411Z",
+      "lastAttempt": "2026-12-06T08:42:56.591Z",
       "githubPushedAt": "2026-08-07T19:01:52Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 17,
+      "attemptCount": 18,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8871,11 +8871,11 @@
     "Haikus": {
       "name": "Haikus",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:35:07.323Z",
+      "lastAttempt": "2026-12-06T08:43:06.132Z",
       "githubPushedAt": "2026-12-03T13:13:11Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 17,
+      "attemptCount": 18,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8884,11 +8884,11 @@
     "Koi": {
       "name": "Koi",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:35:17.253Z",
+      "lastAttempt": "2026-12-06T08:43:15.718Z",
       "githubPushedAt": "2026-09-04T09:31:25Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 13,
+      "attemptCount": 14,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8897,11 +8897,11 @@
     "quicky-rip": {
       "name": "quicky-rip",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:35:27.202Z",
+      "lastAttempt": "2026-12-06T08:43:25.308Z",
       "githubPushedAt": "2026-09-18T07:33:06Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 11,
+      "attemptCount": 12,
       "phases": {
         "apiMigration": false,
         "branchSync": false
@@ -8910,11 +8910,11 @@
     "Chiba-tech": {
       "name": "Chiba-tech",
       "status": "failed",
-      "lastAttempt": "2026-11-29T08:33:57.825Z",
+      "lastAttempt": "2026-12-06T08:42:03.661Z",
       "githubPushedAt": "2026-09-30T17:17:07Z",
       "error": "Codeberg API error: 500 - {\"message\":\"\",\"url\":\"https://codeberg.org/api/swagger\"}\n",
       "errorType": "transient",
-      "attemptCount": 9,
+      "attemptCount": 10,
       "phases": {
         "apiMigration": false,
         "branchSync": false
