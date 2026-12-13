@@ -930,13 +930,16 @@
     },
     "qgis-safecast-simplemap": {
       "name": "qgis-safecast-simplemap",
-      "status": "pending",
-      "attemptCount": 0,
+      "status": "completed",
+      "githubPushedAt": "2026-12-09T01:58:24Z",
+      "attemptCount": 1,
       "phases": {
-        "apiMigration": false,
-        "branchSync": false
+        "apiMigration": true,
+        "branchSync": true
       },
-      "githubPushedAt": "2026-12-09T01:58:24Z"
+      "lastAttempt": "2026-12-13T16:53:19.730Z",
+      "completedAt": "2026-12-13T16:53:21.483Z",
+      "lastSyncedAt": "2026-12-13T16:53:21.483Z"
     }
   }
 }
